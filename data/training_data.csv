@@ -1,0 +1,39 @@
+text,category
+Blue Dart courier charges for warehouse delivery,Logistics
+DTDC parcel delivery charges,Logistics
+FedEx shipment invoice,Logistics
+Courier transportation bill for goods movement,Logistics
+Warehouse loading and unloading charges,Logistics
+Amazon office stationery purchase,Office Supplies
+Printer paper and pens purchase,Office Supplies
+Office desk and chair invoice,Office Supplies
+Stapler and notebooks bill,Office Supplies
+Whiteboard markers purchase,Office Supplies
+AWS monthly cloud hosting bill,Cloud/Software
+Azure cloud infrastructure payment,Cloud/Software
+Google Workspace subscription renewal,Cloud/Software
+Slack software license invoice,Cloud/Software
+Zoom annual subscription bill,Cloud/Software
+Electricity bill for office,Utilities
+Water supply charges invoice,Utilities
+Internet broadband utility payment,Utilities
+Gas utility bill for office kitchen,Utilities
+Monthly power consumption charges,Utilities
+Flight tickets for client meeting,Travel
+Hotel booking during business trip,Travel
+Uber travel reimbursement invoice,Travel
+Train ticket expense for conference,Travel
+Cab fare for airport travel,Travel
+Raw materials procurement invoice,Inventory
+Warehouse inventory stock purchase,Inventory
+Purchase of electronic components,Inventory
+Retail inventory replenishment invoice,Inventory
+Bulk stock purchase for warehouse,Inventory
+AWS EC2 hosting invoice,Cloud/Software
+Azure monthly billing statement,Cloud/Software
+Google Cloud compute charges,Cloud/Software
+ChatGPT enterprise subscription,Cloud/Software
+Dropbox business subscription,Cloud/Software
+Jira software payment,Cloud/Software
+GitHub enterprise invoice,Cloud/Software
+DigitalOcean server hosting bill,Cloud/Software
